@@ -1,0 +1,24 @@
+# Ignore all .pth files
+*.pth
+
+# Ignore output and error text files
+output_*.txt
+error_*.txt
+
+
+# Ignore everything under tb_log/model/
+tb_log/model/
+
+# Ignore everything under saved_models/
+saved_models/
+
+# Ignore everything under kaggles/
+kaggle/
+
+AutoEncoder/outputs/
+
+# (Optional) Common Python ignores — safe and recommended
+__pycache__/
+*.py[cod]
+*.so
+*.egg*
